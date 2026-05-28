@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>النشامى — كأس العالم 2026</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="nav-logo">
+    <div class="flag-strip"><span></span><span></span><span></span></div>
+    <h1>نشامى <span>2026</span></h1>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#" data-page="home" onclick="showPage('home');return false;">الرئيسية</a></li>
+    <li><a href="#" data-page="squad" onclick="showPage('squad');return false;">الفريق</a></li>
+    <li><a href="#" data-page="matches" onclick="showPage('matches');return false;">المباريات</a></li>
+    <li><a href="#" data-page="fanzone" onclick="showPage('fanzone');return false;">زاوية المشجعين</a></li>
+  </ul>
+</nav>
+
+<!-- ===================== HOME ===================== -->
+<div id="home" class="page-section active">
+
+  <div class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-stripes">
+      <div></div><div></div><div></div>
+    </div>
+    <div class="hero-content fade-up">
+      <div class="hero-badge">🇯🇴 للمرة الأولى في التاريخ</div>
+      <h1 class="hero-title">
+        <span class="line1">النشامى</span>
+        <span class="line2">بكأس العالم</span>
+        <span class="line3">USA · Canada · Mexico 2026</span>
+      </h1>
+      <p class="hero-sub">الأردن يكتب التاريخ — أول مشاركة في مونديال 2026</p>
+
+      <div class="countdown">
+        <div class="countdown-item">
+          <span class="countdown-num" id="days">--</span>
+          <span class="countdown-label">يوم</span>
+        </div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-item">
+          <span class="countdown-num" id="hours">--</span>
+          <span class="countdown-label">ساعة</span>
+        </div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-item">
+          <span class="countdown-num" id="mins">--</span>
+          <span class="countdown-label">دقيقة</span>
+        </div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-item">
+          <span class="countdown-num" id="secs">--</span>
+          <span class="countdown-label">ثانية</span>
+        </div>
+      </div>
+
+      <button class="cta-btn" onclick="showPage('matches')">جدول المباريات ←</button>
+    </div>
+  </div>
+
+  <!-- NEWS -->
+  <section>
+    <div class="section-header">
+      <span class="section-tag">آخر الأخبار</span>
+      <h2 class="section-title">أخبار <span>النشامى</span></h2>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.5rem;">
+      <div style="background:#111;border:1px solid rgba(200,150,62,0.25);border-radius:4px;overflow:hidden;transition:transform 0.3s" onmouseover="this.style.transform='translateY(-4px)'" onmouseout="this.style.transform=''">
+        <div style="height:160px;background:linear-gradient(135deg,#1a0505,#2d0a0a);display:flex;align-items:center;justify-content:center;font-size:4rem;border-bottom:2px solid #CE1126">🏆</div>
+        <div style="padding:1.25rem">
+          <span style="font-size:0.65rem;color:#CE1126;letter-spacing:2px">23 مايو 2026</span>
+          <h3 style="font-size:1rem;margin:6px 0;font-weight:700">الأردن يستعد لأول مباراة في المونديال أمام البرازيل</h3>
+          <p style="font-size:0.85rem;color:rgba(255,255,255,0.5);line-height:1.6">المنتخب يكثف تدريباته في معسكر خاص استعداداً للمواجهة التاريخية...</p>
+        </div>
+      </div>
+      <div style="background:#111;border:1px solid rgba(200,150,62,0.25);border-radius:4px;overflow:hidden;transition:transform 0.3s" onmouseover="this.style.transform='translateY(-4px)'" onmouseout="this.style.transform=''">
+        <div style="height:160px;background:linear-gradient(135deg,#001a0a,#003318);display:flex;align-items:center;justify-content:center;font-size:4rem;border-bottom:2px solid #007A3D">⚽</div>
+        <div style="padding:1.25rem">
+          <span style="font-size:0.65rem;color:#CE1126;letter-spacing:2px">20 مايو 2026</span>
+          <h3 style="font-size:1rem;margin:6px 0;font-weight:700">يزن النعيمات أفضل هداف عربي في التصفيات</h3>
+          <p style="font-size:0.85rem;color:rgba(255,255,255,0.5);line-height:1.6">النجم الأردني يتألق ويسجل 12 هدفاً خلال مسيرة التأهل المجيدة...</p>
+        </div>
+      </div>
+      <div style="background:#111;border:1px solid rgba(200,150,62,0.25);border-radius:4px;overflow:hidden;transition:transform 0.3s" onmouseover="this.style.transform='translateY(-4px)'" onmouseout="this.style.transform=''">
+        <div style="height:160px;background:linear-gradient(135deg,#1a1500,#2d2000);display:flex;align-items:center;justify-content:center;font-size:4rem;border-bottom:2px solid #C8963E">🇯🇴</div>
+        <div style="padding:1.25rem">
+          <span style="font-size:0.65rem;color:#CE1126;letter-spacing:2px">17 مايو 2026</span>
+          <h3 style="font-size:1rem;margin:6px 0;font-weight:700">160,000 أردني يحجزون تذاكر لمتابعة المونديال</h3>
+          <p style="font-size:0.85rem;color:rgba(255,255,255,0.5);line-height:1.6">إقبال غير مسبوق من الجماهير الأردنية لمرافقة النشامى في رحلتهم...</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section style="padding-top:0">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem">
+      <div style="background:#111;border:1px solid rgba(206,17,38,0.3);border-radius:4px;padding:1.5rem;text-align:center">
+        <div style="font-family:'Bebas Neue',sans-serif;font-size:3rem;color:#CE1126;line-height:1">23</div>
+        <div style="font-size:0.75rem;color:rgba(255,255,255,0.4);letter-spacing:2px;margin-top:4px">لاعباً في القائمة</div>
+      </div>
+      <div style="background:#111;border:1px solid rgba(206,17,38,0.3);border-radius:4px;padding:1.5rem;text-align:center">
+        <div style="font-family:'Bebas Neue',sans-serif;font-size:3rem;color:#CE1126;line-height:1">3</div>
+        <div style="font-size:0.75rem;color:rgba(255,255,255,0.4);letter-spacing:2px;margin-top:4px">مباريات في الدور الأول</div>
+      </div>
+      <div style="background:#111;border:1px solid rgba(206,17,38,0.3);border-radius:4px;padding:1.5rem;text-align:center">
+        <div style="font-family:'Bebas Neue',sans-serif;font-size:3rem;color:#CE1126;line-height:1">1</div>
+        <div style="font-size:0.75rem;color:rgba(255,255,255,0.4);letter-spacing:2px;margin-top:4px">أول ظهور في المونديال</div>
+      </div>
+      <div style="background:#111;border:1px solid rgba(206,17,38,0.3);border-radius:4px;padding:1.5rem;text-align:center">
+        <div style="font-family:'Bebas Neue',sans-serif;font-size:3rem;color:#CE1126;line-height:1">12</div>
+        <div style="font-size:0.75rem;color:rgba(255,255,255,0.4);letter-spacing:2px;margin-top:4px">هدفاً في التصفيات</div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- ===================== SQUAD ===================== -->
+<div id="squad" class="page-section">
+  <section style="padding-top:100px">
+    <div class="section-header">
+      <span class="section-tag">قائمة الفريق</span>
+      <h2 class="section-title">نجوم <span>النشامى</span></h2>
+    </div>
+
+    <div style="display:flex;gap:1rem;justify-content:center;margin-bottom:2rem;flex-wrap:wrap">
+      <button class="cta-btn" style="background:transparent;border:1px solid #CE1126;color:#CE1126;padding:8px 20px;font-size:0.85rem" onclick="filterPlayers('all')">الكل</button>
+      <button class="cta-btn" style="background:transparent;border:1px solid rgba(200,150,62,0.5);color:rgba(255,255,255,0.6);padding:8px 20px;font-size:0.85rem" onclick="filterPlayers('حارس')">الحراس</button>
+      <button class="cta-btn" style="background:transparent;border:1px solid rgba(200,150,62,0.5);color:rgba(255,255,255,0.6);padding:8px 20px;font-size:0.85rem" onclick="filterPlayers('مدافع')">المدافعون</button>
+      <button class="cta-btn" style="background:transparent;border:1px solid rgba(200,150,62,0.5);color:rgba(255,255,255,0.6);padding:8px 20px;font-size:0.85rem" onclick="filterPlayers('وسط')">الوسطاء</button>
+      <button class="cta-btn" style="background:transparent;border:1px solid rgba(200,150,62,0.5);color:rgba(255,255,255,0.6);padding:8px 20px;font-size:0.85rem" onclick="filterPlayers('مهاجم')">المهاجمون</button>
+    </div>
+
+    <div class="players-grid" id="players-grid"></div>
+  </section>
+</div>
+
+<!-- ===================== MATCHES ===================== -->
+<div id="matches" class="page-section">
+  <section style="padding-top:100px">
+    <div class="section-header">
+      <span class="section-tag">كأس العالم 2026</span>
+      <h2 class="section-title">مباريات <span>المجموعات</span></h2>
+    </div>
+
+    <div style="background:#111;border:1px solid rgba(200,150,62,0.25);border-radius:4px;padding:1rem 2rem;margin-bottom:2rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem">
+      <div>
+        <div style="font-size:0.7rem;color:rgba(255,255,255,0.4);letter-spacing:2px">المجموعة</div>
+        <div style="font-family:'Bebas Neue',sans-serif;font-size:1.8rem;color:#C8963E">المجموعة D</div>
+      </div>
+      <div style="text-align:center">
+        <div style="font-size:0.7rem;color:rgba(255,255,255,0.4);letter-spacing:2px">الملعب</div>
+        <div style="font-weight:700">ملاعب أمريكية متعددة</div>
+      </div>
+      <div style="text-align:left">
+        <div style="font-size:0.7rem;color:rgba(255,255,255,0.4);letter-spacing:2px">الفترة</div>
+        <div style="font-weight:700">يونيو 2026</div>
+      </div>
+    </div>
+
+    <div class="matches-list">
+
+      <div class="match-card">
+        <div class="match-team home">
+          <span class="team-flag">🇧🇷</span>
+          <div class="team-name">البرازيل<small>البرازيل</small></div>
+        </div>
+        <div class="match-center">
+          <div class="match-score">— : —</div>
+          <div class="match-date">11 يونيو 2026 | 22:00</div>
+          <span class="match-status upcoming">قادمة</span>
+        </div>
+        <div class="match-team">
+          <span class="team-flag">🇯🇴</span>
+          <div class="team-name">الأردن<small>النشامى</small></div>
+        </div>
+      </div>
+
+      <div class="match-card">
+        <div class="match-team home">
+          <span class="team-flag">🇯🇴</span>
+          <div class="team-name">الأردن<small>النشامى</small></div>
+        </div>
+        <div class="match-center">
+          <div class="match-score">— : —</div>
+          <div class="match-date">16 يونيو 2026 | 19:00</div>
+          <span class="match-status upcoming">قادمة</span>
+        </div>
+        <div class="match-team">
+          <span class="team-flag">🇨🇭</span>
+          <div class="team-name">سويسرا<small>Switzerland</small></div>
+        </div>
+      </div>
+
+      <div class="match-card">
+        <div class="match-team home">
+          <span class="team-flag">🇸🇷</span>
+          <div class="team-name">سيراليون<small>Sierra Leone</small></div>
+        </div>
+        <div class="match-center">
+          <div class="match-score">— : —</div>
+          <div class="match-date">21 يونيو 2026 | 22:00</div>
+          <span class="match-status upcoming">قادمة</span>
+        </div>
+        <div class="match-team">
+          <span class="team-flag">🇯🇴</span>
+          <div class="team-name">الأردن<small>النشامى</small></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- QUALIFYING JOURNEY -->
+    <div style="margin-top:3rem">
+      <div class="section-header">
+        <span class="section-tag">رحلة التأهل</span>
+        <h2 class="section-title" style="font-size:2rem">مسيرة <span>التصفيات</span></h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem">
+        <div style="background:#111;border-right:3px solid #007A3D;padding:1rem 1.25rem;border-radius:2px">
+          <div style="font-size:0.65rem;color:#007A3D;letter-spacing:2px">فوز</div>
+          <div style="font-weight:700;margin:4px 0">الأردن 2 - 0 كوريا الجنوبية</div>
+          <div style="font-size:0.75rem;color:rgba(255,255,255,0.4)">دور الـ 16 - تصفيات آسيا</div>
+        </div>
+        <div style="background:#111;border-right:3px solid #007A3D;padding:1rem 1.25rem;border-radius:2px">
+          <div style="font-size:0.65rem;color:#007A3D;letter-spacing:2px">فوز</div>
+          <div style="font-weight:700;margin:4px 0">الأردن 1 - 0 استراليا</div>
+          <div style="font-size:0.75rem;color:rgba(255,255,255,0.4)">نصف نهائي - تصفيات آسيا</div>
+        </div>
+        <div style="background:#111;border-right:3px solid #C8963E;padding:1rem 1.25rem;border-radius:2px">
+          <div style="font-size:0.65rem;color:#C8963E;letter-spacing:2px">تعادل → ترجيح</div>
+          <div style="font-weight:700;margin:4px 0">الأردن 1 - 1 اليابان</div>
+          <div style="font-size:0.75rem;color:rgba(255,255,255,0.4)">النهائي - فاز بركلات الترجيح</div>
+        </div>
+        <div style="background:#111;border-right:3px solid #CE1126;padding:1rem 1.25rem;border-radius:2px">
+          <div style="font-size:0.65rem;color:#CE1126;letter-spacing:2px">التأهل الرسمي</div>
+          <div style="font-weight:700;margin:4px 0">🇯🇴 الأردن في كأس العالم</div>
+          <div style="font-size:0.75rem;color:rgba(255,255,255,0.4)">للمرة الأولى في التاريخ 🎉</div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+</div>
+
+<!-- ===================== FAN ZONE ===================== -->
+<div id="fanzone" class="page-section">
+  <section style="padding-top:100px">
+    <div class="section-header">
+      <span class="section-tag">للمشجعين</span>
+      <h2 class="section-title">زاوية <span>المشجعين</span></h2>
+    </div>
+
+    <!-- VOTING -->
+    <div class="vote-section">
+      <h3 class="vote-title">🏅 من أفضل لاعب للنشامى؟ صوّت الآن</h3>
+      <div class="vote-players" id="vote-container"></div>
+    </div>
+
+    <!-- PREDICTION -->
+    <div class="predict-form">
+      <h3 class="vote-title">🔮 توقع نتيجة مباراة الأردن القادمة</h3>
+      <form onsubmit="submitPrediction(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label>اسمك</label>
+            <input type="text" id="fan-name" placeholder="أدخل اسمك">
+          </div>
+          <div class="form-group">
+            <label>مدينتك</label>
+            <input type="text" id="fan-city" placeholder="عمان، إربد، الزرقاء...">
+          </div>
+        </div>
+        <div class="form-group" style="margin-bottom:1rem">
+          <label>توقع النتيجة</label>
+          <select id="fan-score">
+            <option value="">اختر النتيجة</option>
+            <option>الأردن 1 - 0 البرازيل 🔥</option>
+            <option>الأردن 2 - 1 البرازيل 💪</option>
+            <option>الأردن 0 - 0 البرازيل</option>
+            <option>البرازيل 1 - 0 الأردن</option>
+            <option>البرازيل 2 - 0 الأردن</option>
+          </select>
+        </div>
+        <button type="submit" class="cta-btn" style="width:100%">سجّل توقعك 🇯🇴</button>
+      </form>
+    </div>
+
+    <!-- CHANT -->
+    <div style="margin-top:2rem;background:#111;border:1px solid rgba(200,150,62,0.25);border-radius:4px;padding:2rem;text-align:center">
+      <div style="font-size:3rem;margin-bottom:1rem">🎵</div>
+      <h3 style="font-family:'Bebas Neue',sans-serif;font-size:2rem;color:#C8963E;letter-spacing:3px;margin-bottom:0.5rem">هيا النشامى</h3>
+      <p style="color:rgba(255,255,255,0.5);font-size:0.95rem;line-height:1.8">يلا يلا النشامى، قلوبنا معاكم<br>الأردن فوق الكل، ما في مثل شعبنا<br>🇯🇴 ❤️ 🇯🇴</p>
+    </div>
+
+  </section>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-flag"><span></span><span></span><span></span></div>
+  <div style="font-family:'Bebas Neue',sans-serif;font-size:1.5rem;letter-spacing:4px;color:rgba(255,255,255,0.6);margin-top:0.5rem">النشامى — كأس العالم 2026</div>
+  <div class="footer-text">مشروع مادة برمجة تطبيقات الإنترنت | HTML · CSS · JavaScript · PHP</div>
+</footer>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script src="js/main.js"></script>
+<script>
+// Players data
+const players = [
+  { num:1, name:'باسم منطش', pos:'حارس', emoji:'🧤', apps:45, goals:0, clean:18 },
+  { num:12, name:'إياد أبو العلاء', pos:'حارس', emoji:'🧤', apps:20, goals:0, clean:8 },
+  { num:2, name:'يحيى نصراوي', pos:'مدافع', emoji:'🛡️', apps:38, goals:2, clean:0 },
+  { num:5, name:'نادر أبو هاشم', pos:'مدافع', emoji:'🛡️', apps:52, goals:4, clean:0 },
+  { num:6, name:'شادي أبو هاشم', pos:'مدافع', emoji:'🛡️', apps:41, goals:1, clean:0 },
+  { num:3, name:'مؤيد الخلايلة', pos:'مدافع', emoji:'🛡️', apps:35, goals:2, clean:0 },
+  { num:8, name:'أحمد حيدوس', pos:'وسط', emoji:'⚡', apps:58, goals:7, clean:0 },
+  { num:10, name:'صالح الخواص', pos:'وسط', emoji:'🎯', apps:60, goals:9, clean:0 },
+  { num:7, name:'إيهاب الحسان', pos:'وسط', emoji:'🦅', apps:44, goals:5, clean:0 },
+  { num:14, name:'بلال أبو الهيجاء', pos:'وسط', emoji:'💨', apps:39, goals:3, clean:0 },
+  { num:9, name:'يزن النعيمات', pos:'مهاجم', emoji:'⚽', apps:65, goals:28, clean:0 },
+  { num:11, name:'معز أبو عرقوب', pos:'مهاجم', emoji:'🏃', apps:50, goals:19, clean:0 },
+  { num:17, name:'علي الوليدات', pos:'مهاجم', emoji:'🔥', apps:33, goals:11, clean:0 },
+];
+
+let currentFilter = 'all';
+
+function filterPlayers(pos) {
+  currentFilter = pos;
+  const filtered = pos === 'all' ? players : players.filter(p => p.pos === pos);
+  const grid = document.getElementById('players-grid');
+  grid.innerHTML = filtered.map(p => `
+    <div class="player-card fade-up">
+      <div class="player-num">${p.num}</div>
+      <div class="player-avatar">${p.emoji}</div>
+      <div class="player-info">
+        <div class="player-name">${p.name}</div>
+        <div class="player-pos">${p.pos}</div>
+        <div class="player-stats">
+          <div class="stat">
+            <div class="stat-val">${p.apps}</div>
+            <div class="stat-lbl">مباراة</div>
+          </div>
+          <div class="stat">
+            <div class="stat-val">${p.pos === 'حارس' ? p.clean : p.goals}</div>
+            <div class="stat-lbl">${p.pos === 'حارس' ? 'شباك' : 'هدف'}</div>
+          </div>
+          <div class="stat">
+            <div class="stat-val">${p.num}</div>
+            <div class="stat-lbl">رقم</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+
+filterPlayers('all');
+</script>
+</body>
+</html>
